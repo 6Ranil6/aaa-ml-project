@@ -1,0 +1,7 @@
+/catboost_info
+/catboost_models
+/test
+/train
+*.parquet
+*.csv
+*.zip

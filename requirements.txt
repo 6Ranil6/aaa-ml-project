@@ -1,0 +1,13 @@
+pandas
+numpy
+sentence-transformers
+torch
+torchvision
+Pillow
+timm
+scikit-learn
+matplotlib
+feature-engine
+catboost
+joblib
+fastparquet
